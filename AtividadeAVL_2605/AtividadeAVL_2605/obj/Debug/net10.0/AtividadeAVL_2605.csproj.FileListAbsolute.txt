@@ -1,0 +1,14 @@
+C:\SI unidade C\AtividadeAVL_2605\AtividadeAVL_2605\bin\Debug\net10.0\AtividadeAVL_2605.exe
+C:\SI unidade C\AtividadeAVL_2605\AtividadeAVL_2605\bin\Debug\net10.0\AtividadeAVL_2605.deps.json
+C:\SI unidade C\AtividadeAVL_2605\AtividadeAVL_2605\bin\Debug\net10.0\AtividadeAVL_2605.runtimeconfig.json
+C:\SI unidade C\AtividadeAVL_2605\AtividadeAVL_2605\bin\Debug\net10.0\AtividadeAVL_2605.dll
+C:\SI unidade C\AtividadeAVL_2605\AtividadeAVL_2605\bin\Debug\net10.0\AtividadeAVL_2605.pdb
+C:\SI unidade C\AtividadeAVL_2605\AtividadeAVL_2605\obj\Debug\net10.0\AtividadeAVL_2605.GeneratedMSBuildEditorConfig.editorconfig
+C:\SI unidade C\AtividadeAVL_2605\AtividadeAVL_2605\obj\Debug\net10.0\AtividadeAVL_2605.AssemblyInfoInputs.cache
+C:\SI unidade C\AtividadeAVL_2605\AtividadeAVL_2605\obj\Debug\net10.0\AtividadeAVL_2605.AssemblyInfo.cs
+C:\SI unidade C\AtividadeAVL_2605\AtividadeAVL_2605\obj\Debug\net10.0\AtividadeAVL_2605.csproj.CoreCompileInputs.cache
+C:\SI unidade C\AtividadeAVL_2605\AtividadeAVL_2605\obj\Debug\net10.0\AtividadeAVL_2605.dll
+C:\SI unidade C\AtividadeAVL_2605\AtividadeAVL_2605\obj\Debug\net10.0\refint\AtividadeAVL_2605.dll
+C:\SI unidade C\AtividadeAVL_2605\AtividadeAVL_2605\obj\Debug\net10.0\AtividadeAVL_2605.pdb
+C:\SI unidade C\AtividadeAVL_2605\AtividadeAVL_2605\obj\Debug\net10.0\AtividadeAVL_2605.genruntimeconfig.cache
+C:\SI unidade C\AtividadeAVL_2605\AtividadeAVL_2605\obj\Debug\net10.0\ref\AtividadeAVL_2605.dll
